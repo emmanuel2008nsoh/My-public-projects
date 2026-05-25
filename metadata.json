@@ -1,0 +1,6 @@
+{
+  "name": "Remote Trackpad & Keyboard",
+  "description": "Turn your smartphone into a remote touchpad and keyboard for your computer over local Wi-Fi. Features smooth touchpad gestures, custom scroll controls, quick shortcuts, media keys, modifier holds, and connection history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
